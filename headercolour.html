@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Change the header colour</title>
+        <style>
+            #myElement{
+                border: 2px solid #CCC;
+                width: 100px;
+                height: 100px;
+            }
+        </style>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <h2>Lets change the font colour of HTML element in Javascript.</h2>
+        <div id="myElement">Hello Lovely World</div>
+        <br>
+        <button type="circle" onclick="changeStyle()">Click Me Please!</button>
+        <script>
+            function "changeStyle()" {
+                var element=doucument.getById("myElement");
+                element.style.color="#FF0000";
+            }
+        </script>
+    </body>
+</html>
